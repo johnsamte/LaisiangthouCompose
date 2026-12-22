@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Laisiangthou</string>
+    <string name="widget_description">Display a random verse from Laisiangthou</string>
+</resources>

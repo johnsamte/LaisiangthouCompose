@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Existing image sharing -->
+    <cache-path
+        name="shared_images"
+        path="images/" />
+
+    <!-- APK update download -->
+    <external-files-path
+        name="downloads"
+        path="Download/" />
+
+</paths>
